@@ -118,9 +118,6 @@ set(VERSION_OF_GCC "[default]"
 set(VERSION_OF_BINUTILS "[default]"
     CACHE STRING "The version of Binutils to install.")
 
-set(VERSION_OF_DOXYGEN "[default]"
-    CACHE STRING "The version of Doxygen to install.")
-
 set(VERSION_OF_OPENBLAS "[default]"
     CACHE STRING "The version of OpenBLAS to install.")
 
@@ -280,7 +277,6 @@ if     (VERSION MATCHES "^(main)$")
     set(VERSION_OF_ZSH          "")
     set(VERSION_OF_GCC          "13")
     set(VERSION_OF_BINUTILS     "")
-    set(VERSION_OF_DOXYGEN      "")
     set(VERSION_OF_OPENBLAS     "")
     set(VERSION_OF_OPENMPI      "")
     set(VERSION_OF_PYTHON       "3.12")
@@ -290,7 +286,6 @@ elseif (VERSION MATCHES "^([0-9]+)$")
         set(VERSION_OF_ZSH          "")
         set(VERSION_OF_GCC          "13")
         set(VERSION_OF_BINUTILS     "")
-        set(VERSION_OF_DOXYGEN      "")
         set(VERSION_OF_OPENBLAS     "")
         set(VERSION_OF_OPENMPI      "")
         set(VERSION_OF_PYTHON       "3.12")
@@ -308,9 +303,6 @@ if (NOT "$CACHE{VERSION_OF_GCC}" STREQUAL "[default]")
 endif()
 if (NOT "$CACHE{VERSION_OF_BINUTILS}" STREQUAL "[default]")
     set(VERSION_OF_BINUTILS "$CACHE{VERSION_OF_BINUTILS}")
-endif()
-if (NOT "$CACHE{VERSION_OF_DOXYGEN}" STREQUAL "[default]")
-    set(VERSION_OF_DOXYGEN "$CACHE{VERSION_OF_DOXYGEN}")
 endif()
 if (NOT "$CACHE{VERSION_OF_OPENBLAS}" STREQUAL "[default]")
     set(VERSION_OF_OPENBLAS "$CACHE{VERSION_OF_OPENBLAS}")
@@ -425,7 +417,6 @@ message(STATUS "REMOTE_URL_OF_DOCS              = ${REMOTE_URL_OF_DOCS}")
 message(STATUS "VERSION_OF_ZSH                  = ${VERSION_OF_ZSH} (CACHE: $CACHE{VERSION_OF_ZSH})")
 message(STATUS "VERSION_OF_GCC                  = ${VERSION_OF_GCC} (CACHE: $CACHE{VERSION_OF_GCC})")
 message(STATUS "VERSION_OF_BINUTILS             = ${VERSION_OF_BINUTILS} (CACHE: $CACHE{VERSION_OF_BINUTILS})")
-message(STATUS "VERSION_OF_DOXYGEN              = ${VERSION_OF_DOXYGEN} (CACHE: $CACHE{VERSION_OF_DOXYGEN})")
 message(STATUS "VERSION_OF_OPENBLAS             = ${VERSION_OF_OPENBLAS} (CACHE: $CACHE{VERSION_OF_OPENBLAS})")
 message(STATUS "VERSION_OF_OPENMPI              = ${VERSION_OF_OPENMPI} (CACHE: $CACHE{VERSION_OF_OPENMPI})")
 message(STATUS "VERSION_OF_PYTHON               = ${VERSION_OF_PYTHON} (CACHE: $CACHE{VERSION_OF_PYTHON})")
@@ -530,7 +521,6 @@ set(SCRIPT_MODE_CACHE
     -D VERSION_OF_ZSH=${VERSION_OF_ZSH}
     -D VERSION_OF_GCC=${VERSION_OF_GCC}
     -D VERSION_OF_BINUTILS=${VERSION_OF_BINUTILS}
-    -D VERSION_OF_DOXYGEN=${VERSION_OF_DOXYGEN}
     -D VERSION_OF_OPENBLAS=${VERSION_OF_OPENBLAS}
     -D VERSION_OF_OPENMPI=${VERSION_OF_OPENMPI}
     -D VERSION_OF_PYTHON=${VERSION_OF_PYTHON}

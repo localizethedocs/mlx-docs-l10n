@@ -15,7 +15,6 @@ find_package(Git        MODULE REQUIRED)
 find_package(Gettext    MODULE REQUIRED COMPONENTS Msgcat Msgmerge)
 find_package(Python     MODULE REQUIRED COMPONENTS Interpreter)
 find_package(Sphinx     MODULE REQUIRED COMPONENTS Build)
-find_package(Doxygen    MODULE REQUIRED)
 include(LogUtils)
 include(GitUtils)
 include(JsonUtils)
@@ -63,42 +62,6 @@ message("MODE_OF_UPDATE         = ${MODE_OF_UPDATE}")
 message("UPDATE_POT_REQUIRED    = ${UPDATE_POT_REQUIRED}")
 message("")
 restore_cmake_message_indent()
-
-
-if (VERSION MATCHES "^([0-9]+)\\.([0-9]+)$" AND
-    VERSION VERSION_LESS_EQUAL    "0.11"    AND
-    VERSION VERSION_GREATER_EQUAL "0.0")
-else()
-    message(STATUS "Running 'doxygen' command to generate .xml files...")
-    file(MAKE_DIRECTORY "${PROJ_OUT_REPO_DIR}/doc/build")
-    remove_cmake_message_indent()
-    message("")
-    execute_process(
-        COMMAND ${Doxygen_EXECUTABLE}
-        WORKING_DIRECTORY ${PROJ_OUT_REPO_DOCS_DIR}
-        ECHO_OUTPUT_VARIABLE
-        ECHO_ERROR_VARIABLE
-        RESULT_VARIABLE RES_VAR
-        OUTPUT_VARIABLE OUT_VAR OUTPUT_STRIP_TRAILING_WHITESPACE
-        ERROR_VARIABLE  ERR_VAR ERROR_STRIP_TRAILING_WHITESPACE)
-    if (RES_VAR EQUAL 0)
-        if (ERR_VAR)
-            string(CONCAT WARNING_REASON
-            "The command succeeded with warnings.\n\n"
-            "    result:\n\n${RES_VAR}\n\n"
-            "    stderr:\n\n${ERR_VAR}")
-            message("${WARNING_REASON}")
-        endif()
-    else()
-        string(CONCAT FAILURE_REASON
-        "The command failed with fatal errors.\n\n"
-        "    result:\n\n${RES_VAR}\n\n"
-        "    stderr:\n\n${ERR_VAR}")
-        message(FATAL_ERROR "${FAILURE_REASON}")
-    endif()
-    message("")
-    restore_cmake_message_indent()
-endif()
 
 
 message(STATUS "Adding 'custom' into 'extensions' list in 'conf.py' file...")

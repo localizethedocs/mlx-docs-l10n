@@ -172,7 +172,7 @@ message("")
 restore_cmake_message_indent()
 
 
-message(STATUS "Running 'conda install' command to install dependencies...")
+message(STATUS "Running 'conda install' command to install the requirements...")
 remove_cmake_message_indent()
 message("")
 execute_process(
@@ -181,7 +181,6 @@ execute_process(
             conda-forge::gcc=${VERSION_OF_GCC}
             conda-forge::gxx=${VERSION_OF_GCC}
             conda-forge::binutils=${VERSION_OF_BINUTILS}
-            conda-forge::doxygen=${VERSION_OF_DOXYGEN}
             conda-forge::openblas=${VERSION_OF_OPENBLAS}
             conda-forge::openmpi=${VERSION_OF_OPENMPI}
             conda-forge::python=${VERSION_OF_PYTHON}
@@ -237,35 +236,34 @@ message("")
 restore_cmake_message_indent()
 
 
-message(STATUS "Running 'pip install' command to install the requirements...")
+message(STATUS "Running 'python -m pip install' command to install the requirements...")
 if (CMAKE_HOST_LINUX)
     set(ENV_PATH                "${PROJ_CONDA_DIR}/bin:$ENV{PATH}")
     set(ENV_LD_LIBRARY_PATH     "${PROJ_CONDA_DIR}/lib:$ENV{LD_LIBRARY_PATH}")
+    set(ENV_CMAKE_PREFIX_PATH   "${PROJ_CONDA_DIR}")  # Required for finding include dirs of BLAS and Lapack
     set(ENV_VARS_OF_SYSTEM      PATH=${ENV_PATH}
-                                LD_LIBRARY_PATH=${ENV_LD_LIBRARY_PATH})
+                                LD_LIBRARY_PATH=${ENV_LD_LIBRARY_PATH}
+                                CMAKE_PREFIX_PATH=${ENV_CMAKE_PREFIX_PATH})
 elseif (CMAKE_HOST_WIN32)
     set(ENV_PATH                "${PROJ_CONDA_DIR}/bin"
                                 "${PROJ_CONDA_DIR}/Scripts"
                                 "${PROJ_CONDA_DIR}/Library/bin"
                                 "${PROJ_CONDA_DIR}"
                                 "$ENV{PATH}")
+    set(ENV_CMAKE_PREFIX_PATH   "${PROJ_CONDA_DIR}")  # Required for finding include dirs of BLAS and Lapack
     string(REPLACE ";" "\\\\;"  ENV_PATH "${ENV_PATH}")
-    set(ENV_VARS_OF_SYSTEM      PATH=${ENV_PATH})
+    set(ENV_VARS_OF_SYSTEM      PATH=${ENV_PATH}
+                                CMAKE_PREFIX_PATH=${ENV_CMAKE_PREFIX_PATH})
 else()
     message(FATAL_ERROR "Invalid OS platform. (${CMAKE_HOST_SYSTEM_NAME})")
 endif()
-set(REQUIREMENTS_PATH   "${PROJ_OUT_REPO_DIR}/docs/requirements.txt")
-file(READ "${REQUIREMENTS_PATH}" REQUIREMENTS_CNT)
 remove_cmake_message_indent()
-message("")
-message("${REQUIREMENTS_PATH}")
-message("${REQUIREMENTS_CNT}")
 message("")
 execute_process(
     COMMAND ${CMAKE_COMMAND} -E env
             ${ENV_VARS_OF_SYSTEM}
             ${Python_EXECUTABLE} -m pip install
-            --requirement=${REQUIREMENTS_PATH}
+            .[docs]
             --progress-bar=off
             --verbose
     WORKING_DIRECTORY ${PROJ_OUT_REPO_DIR}
@@ -294,80 +292,6 @@ restore_cmake_message_indent()
 
 
 find_package(Sphinx     MODULE REQUIRED COMPONENTS Build)
-
-
-message(STATUS "Removing directory '${PROJ_OUT_REPO_DIR}/build/'...")
-if (EXISTS "${PROJ_OUT_REPO_DIR}/build")
-    file(REMOVE_RECURSE "${PROJ_OUT_REPO_DIR}/build")
-    remove_cmake_message_indent()
-    message("")
-    message("Directory '${PROJ_OUT_REPO_DIR}/build/' exists.")
-    message("Removed '${PROJ_OUT_REPO_DIR}/build/'.")
-    message("")
-    restore_cmake_message_indent()
-else()
-    remove_cmake_message_indent()
-    message("")
-    message("Directory '${PROJ_OUT_REPO_DIR}/build/' does NOT exist.")
-    message("No need to remove '${PROJ_OUT_REPO_DIR}/build/'.")
-    message("")
-    restore_cmake_message_indent()
-endif()
-
-
-message(STATUS "Running 'pip install' command to install the 'mlx' package from sources...")
-if (CMAKE_HOST_LINUX)
-    set(ENV_PATH                "${PROJ_CONDA_DIR}/bin:$ENV{PATH}")
-    set(ENV_LD_LIBRARY_PATH     "${PROJ_CONDA_DIR}/lib:$ENV{LD_LIBRARY_PATH}")
-    set(ENV_CMAKE_PREFIX_PATH   "${PROJ_CONDA_DIR}")  # Required for finding include dirs of BLAS and Lapack
-    set(ENV_VARS_OF_SYSTEM      PATH=${ENV_PATH}
-                                LD_LIBRARY_PATH=${ENV_LD_LIBRARY_PATH}
-                                CMAKE_PREFIX_PATH=${ENV_CMAKE_PREFIX_PATH})
-elseif (CMAKE_HOST_WIN32)
-    set(ENV_PATH                "${PROJ_CONDA_DIR}/bin"
-                                "${PROJ_CONDA_DIR}/Scripts"
-                                "${PROJ_CONDA_DIR}/Library/bin"
-                                "${PROJ_CONDA_DIR}"
-                                "$ENV{PATH}")
-    set(ENV_CMAKE_PREFIX_PATH   "${PROJ_CONDA_DIR}")  # Required for finding include dirs of BLAS and Lapack
-    string(REPLACE ";" "\\\\;"  ENV_PATH "${ENV_PATH}")
-    set(ENV_VARS_OF_SYSTEM      PATH=${ENV_PATH}
-                                CMAKE_PREFIX_PATH=${ENV_CMAKE_PREFIX_PATH})
-else()
-    message(FATAL_ERROR "Invalid OS platform. (${CMAKE_HOST_SYSTEM_NAME})")
-endif()
-remove_cmake_message_indent()
-message("")
-execute_process(
-    COMMAND ${CMAKE_COMMAND} -E env
-            ${ENV_VARS_OF_SYSTEM}
-            ${Python_EXECUTABLE} -m pip install
-            .
-            --progress-bar=off
-            --verbose
-    WORKING_DIRECTORY ${PROJ_OUT_REPO_DIR}
-    ECHO_OUTPUT_VARIABLE
-    ECHO_ERROR_VARIABLE
-    RESULT_VARIABLE RES_VAR
-    OUTPUT_VARIABLE OUT_VAR OUTPUT_STRIP_TRAILING_WHITESPACE
-    ERROR_VARIABLE  ERR_VAR ERROR_STRIP_TRAILING_WHITESPACE)
-if (RES_VAR EQUAL 0)
-    if (ERR_VAR)
-        string(CONCAT WARNING_REASON
-        "The command succeeded with warnings.\n\n"
-        "    result:\n\n${RES_VAR}\n\n"
-        "    stderr:\n\n${ERR_VAR}")
-        message("${WARNING_REASON}")
-    endif()
-else()
-    string(CONCAT FAILURE_REASON
-    "The command failed with fatal errors.\n"
-    "    result:\n${RES_VAR}\n"
-    "    stderr:\n${ERR_VAR}")
-    message(FATAL_ERROR "${FAILURE_REASON}")
-endif()
-message("")
-restore_cmake_message_indent()
 
 
 message(STATUS "The followings are the installed packages in the Conda environment...")
