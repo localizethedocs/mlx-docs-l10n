@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MLX main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-12 17:11+0000\n"
+"POT-Creation-Date: 2026-12-08 09:40+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -62,4 +62,21 @@ msgstr ""
 
 #: ../../../src/usage/precision.rst:31
 msgid "MLX_CONV_WINOGRAD=0 python my_script.py"
+msgstr ""
+
+#: ../../../src/usage/precision.rst:35
+msgid ""
+"On Metal, ``quantized_matmul`` with ``\"affine\"`` weights can quantize "
+"large ``float16`` or ``bfloat16`` inputs to 8-bit integers on supported "
+"hardware. This is faster, but the added error can be as large as the error "
+"of 8-bit weights."
+msgstr ""
+
+#: ../../../src/usage/precision.rst:40
+msgid ""
+"To keep the input precision, set :envvar:`MLX_ENABLE_INT8_QMM` to ``0``:"
+msgstr ""
+
+#: ../../../src/usage/precision.rst:42
+msgid "MLX_ENABLE_INT8_QMM=0 python my_script.py"
 msgstr ""

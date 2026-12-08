@@ -1,0 +1,103 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Apple
+# This file is distributed under the same license as the MLX package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: MLX main\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-08 09:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../src/python/_autosummary/mlx.core.fast.gated_delta_update.rst:2
+msgid "mlx.core.fast.gated\\_delta\\_update"
+msgstr ""
+
+#: ../../../docstring of mlx.core.fast.gated_delta_update:1
+msgid "Gated delta network forward pass."
+msgstr ""
+
+#: ../../../docstring of mlx.core.fast.gated_delta_update:3
+msgid ""
+"The number of value heads ``Hv`` must be a multiple of the number of query "
+"and key heads ``Hk``."
+msgstr ""
+
+#: ../../../docstring of mlx.core.fast.gated_delta_update:0
+msgid "Parameters"
+msgstr ""
+
+#: ../../../docstring of mlx.core.fast.gated_delta_update:6
+msgid "Queries with shape ``[B, T, Hk, Dk]``."
+msgstr ""
+
+#: ../../../docstring of mlx.core.fast.gated_delta_update:8
+msgid "Keys with shape ``[B, T, Hk, Dk]``."
+msgstr ""
+
+#: ../../../docstring of mlx.core.fast.gated_delta_update:10
+msgid "Values with shape ``[B, T, Hv, Dv]``."
+msgstr ""
+
+#: ../../../docstring of mlx.core.fast.gated_delta_update:12
+msgid ""
+"Decay rates in linear space with shape ``[B, T, Hv]`` or ``[B, T, Hv, Dk]``."
+msgstr ""
+
+#: ../../../docstring of mlx.core.fast.gated_delta_update:15
+msgid "Delta update rates with shape ``[B, T, Hv]``."
+msgstr ""
+
+#: ../../../docstring of mlx.core.fast.gated_delta_update:17
+msgid "Initial state with shape ``[B, Hv, Dv, Dk]``. Default: zeros."
+msgstr ""
+
+#: ../../../docstring of mlx.core.fast.gated_delta_update:20
+msgid ""
+"Boolean mask with shape ``[B, T]``. False entries leave the state unchanged "
+"and produce zero output. Default: ``None``."
+msgstr ""
+
+#: ../../../docstring of mlx.core.fast.gated_delta_update:24
+msgid ""
+"A number of time steps ``c`` with ``0 < c < T``. If given, the returned "
+"state has shape ``[2, B, Hv, Dv, Dk]`` and holds the states after ``c`` and "
+"after ``T`` time steps. Default: ``None``."
+msgstr ""
+
+#: ../../../docstring of mlx.core.fast.gated_delta_update:29
+msgid ""
+"If ``True``, the returned state has shape ``[T, B, Hv, Dv, Dk]`` and holds "
+"the state after every time step. Default: ``False``."
+msgstr ""
+
+#: ../../../docstring of mlx.core.fast.gated_delta_update:0
+msgid "Returns"
+msgstr ""
+
+#: ../../../docstring of mlx.core.fast.gated_delta_update:34
+msgid ""
+"The output with shape ``[B, T, Hv, Dv]`` and the final state with shape "
+"``[B, Hv, Dv, Dk]`` and dtype ``float32``, or the stacked states described "
+"above."
+msgstr ""
+
+#: ../../../docstring of mlx.core.fast.gated_delta_update:0
+msgid "Return type"
+msgstr ""
+
+#: ../../../docstring of mlx.core.fast.gated_delta_update:39
+msgid ""
+"With ``state_at`` or ``intermediate_states``, inputs that have a fused Metal "
+"kernel run the sequential kernel rather than the chunked one, and other "
+"inputs run the per-step fallback. ``intermediate_states`` allocates ``T * B "
+"* Hv * Dv * Dk`` float32 values. Neither option is supported on CUDA yet."
+msgstr ""

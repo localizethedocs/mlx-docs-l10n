@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MLX main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-31 15:41+0000\n"
+"POT-Creation-Date: 2026-12-08 09:40+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -65,65 +65,75 @@ msgstr ""
 msgid "Wrap ``module`` in a :class:`FullyShardedModule`."
 msgstr ""
 
-#: ../../../src/python/nn/distributed.rst:21
+#: ../../../src/python/nn/distributed.rst:25:<autosummary>:1
+msgid ""
+":py:obj:`clip_grad_norm_sharded <mlx.nn.utils.clip_grad_norm_sharded>`\\ \\"
+"(gradients\\, max\\_norm\\)"
+msgstr ""
+
+#: ../../../src/python/nn/distributed.rst:25:<autosummary>:1
+msgid "Clip the global norm of gradients that are sharded across a group."
+msgstr ""
+
+#: ../../../src/python/nn/distributed.rst:27
 msgid "Layers"
 msgstr ""
 
-#: ../../../src/python/nn/distributed.rst:32:<autosummary>:1
+#: ../../../src/python/nn/distributed.rst:38:<autosummary>:1
 msgid ""
 ":py:obj:`AllToShardedLinear <mlx.nn.AllToShardedLinear>`\\ \\"
 "(input\\_dims\\, output\\_dims\\)"
 msgstr ""
 
-#: ../../../src/python/nn/distributed.rst:32:<autosummary>:1
+#: ../../../src/python/nn/distributed.rst:38:<autosummary>:1
 msgid ""
 "Each member of the group applies part of the affine transformation such that "
 "the result is sharded across the group."
 msgstr ""
 
-#: ../../../src/python/nn/distributed.rst:32:<autosummary>:1
+#: ../../../src/python/nn/distributed.rst:38:<autosummary>:1
 msgid ""
 ":py:obj:`ShardedToAllLinear <mlx.nn.ShardedToAllLinear>`\\ \\"
 "(input\\_dims\\, output\\_dims\\)"
 msgstr ""
 
-#: ../../../src/python/nn/distributed.rst:32:<autosummary>:1
+#: ../../../src/python/nn/distributed.rst:38:<autosummary>:1
 msgid ""
 "Each member of the group applies part of the affine transformation and then "
 "aggregates the results."
 msgstr ""
 
-#: ../../../src/python/nn/distributed.rst:32:<autosummary>:1
+#: ../../../src/python/nn/distributed.rst:38:<autosummary>:1
 msgid ""
 ":py:obj:`QuantizedAllToShardedLinear <mlx.nn.QuantizedAllToShardedLinear>`\\ "
 "\\(input\\_dims\\, ...\\)"
 msgstr ""
 
-#: ../../../src/python/nn/distributed.rst:32:<autosummary>:1
+#: ../../../src/python/nn/distributed.rst:38:<autosummary>:1
 msgid ""
 "Each member of the group applies part of the affine transformation with a "
 "quantized matrix such that the result is sharded across the group."
 msgstr ""
 
-#: ../../../src/python/nn/distributed.rst:32:<autosummary>:1
+#: ../../../src/python/nn/distributed.rst:38:<autosummary>:1
 msgid ""
 ":py:obj:`QuantizedShardedToAllLinear <mlx.nn.QuantizedShardedToAllLinear>`\\ "
 "\\(input\\_dims\\, ...\\)"
 msgstr ""
 
-#: ../../../src/python/nn/distributed.rst:32:<autosummary>:1
+#: ../../../src/python/nn/distributed.rst:38:<autosummary>:1
 msgid ""
 "Each member of the group applies part of the affine transformation using the "
 "quantized matrix and then aggregates the results."
 msgstr ""
 
-#: ../../../src/python/nn/distributed.rst:32:<autosummary>:1
+#: ../../../src/python/nn/distributed.rst:38:<autosummary>:1
 msgid ""
 ":py:obj:`FullyShardedModule <mlx.nn.FullyShardedModule>`\\ \\(module\\[\\, "
 "group\\, ...\\]\\)"
 msgstr ""
 
-#: ../../../src/python/nn/distributed.rst:32:<autosummary>:1
+#: ../../../src/python/nn/distributed.rst:38:<autosummary>:1
 msgid ""
 "Wrap a module so each member of the group holds only a shard of its "
 "parameters."

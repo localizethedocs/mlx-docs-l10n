@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MLX main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-12-22 08:23+0000\n"
+"POT-Creation-Date: 2026-12-08 09:40+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -47,11 +47,15 @@ msgstr ""
 msgid "The divisor to compute the variance is ``N - ddof``, defaults to 0."
 msgstr ""
 
+#: ../../../docstring of mlx.core.std:15
+msgid "If set, overrides ``ddof``. Default: ``None``."
+msgstr ""
+
 #: ../../../src/python/_autosummary/mlx.core.std.rst:0
 msgid "Returns"
 msgstr "回傳值"
 
-#: ../../../docstring of mlx.core.std:16
+#: ../../../docstring of mlx.core.std:19
 msgid "The output array of standard deviations."
 msgstr "標準差的輸出陣列。"
 

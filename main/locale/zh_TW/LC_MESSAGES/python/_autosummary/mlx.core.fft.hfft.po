@@ -1,0 +1,66 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Apple
+# This file is distributed under the same license as the MLX package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: MLX main\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-08 09:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../src/python/_autosummary/mlx.core.fft.hfft.rst:2
+msgid "mlx.core.fft.hfft"
+msgstr ""
+
+#: ../../../docstring of mlx.core.fft.hfft:1
+msgid ""
+"One dimensional discrete Hermitian Fourier Transform on a complex input."
+msgstr ""
+
+#: ../../../src/python/_autosummary/mlx.core.fft.hfft.rst:0
+msgid "Parameters"
+msgstr ""
+
+#: ../../../docstring of mlx.core.fft.hfft:3
+msgid "The complex input array."
+msgstr ""
+
+#: ../../../docstring of mlx.core.fft.hfft:5
+msgid ""
+"Size of the transformed axis. ``n`` is the output length, the input spectrum "
+"is adjusted to ``n // 2 + 1`` and when omitted defaults to ``2 * "
+"(a.shape[axis] - 1)``."
+msgstr ""
+
+#: ../../../docstring of mlx.core.fft.hfft:9
+msgid "Axis along which to perform the FFT. The default is ``-1``."
+msgstr ""
+
+#: ../../../docstring of mlx.core.fft.hfft:12
+msgid ""
+"One of ``\"backward\"``, ``\"ortho\"``, or ``\"forward\"``. Default is "
+"``\"backward\"``."
+msgstr ""
+
+#: ../../../src/python/_autosummary/mlx.core.fft.hfft.rst:0
+msgid "Returns"
+msgstr ""
+
+#: ../../../docstring of mlx.core.fft.hfft:16
+msgid ""
+"The Hermitian DFT of the input along the given axis. The output data type "
+"will be real."
+msgstr ""
+
+#: ../../../src/python/_autosummary/mlx.core.fft.hfft.rst:0
+msgid "Return type"
+msgstr ""

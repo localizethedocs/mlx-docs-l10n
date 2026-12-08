@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MLX main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-31 15:41+0000\n"
+"POT-Creation-Date: 2026-12-08 09:40+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -33,11 +33,11 @@ msgstr "範例"
 msgid "Python API Reference"
 msgstr "Python API 參考"
 
-#: ../../../src/index.rst:86
+#: ../../../src/index.rst:87
 msgid "C++ API Reference"
 msgstr "C++ API 參考"
 
-#: ../../../src/index.rst:92
+#: ../../../src/index.rst:94
 msgid "Further Reading"
 msgstr "延伸閱讀"
 
