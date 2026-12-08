@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MLX main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-12-22 08:23+0000\n"
+"POT-Creation-Date: 2026-12-08 09:40+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -69,6 +69,23 @@ msgstr ""
 #: ../../../../../../.conda/lib/python3.12/site-packages/mlx/nn/layers/positional_encoding.py:docstring
 #: of mlx.nn.layers.positional_encoding.RoPE:19
 msgid "The scale used to scale the positions. Default: ``1.0``."
+msgstr ""
+
+#: ../../../../../../.conda/lib/python3.12/site-packages/mlx/nn/layers/positional_encoding.py:docstring
+#: of mlx.nn.layers.positional_encoding.RoPE:22
+msgid ""
+"The wavelength of each rotated pair of features, of shape ``(dims // 2,)``. "
+"When given it takes precedence over ``base``. Use it to express rotary "
+"encodings that are not a plain power law, for example the scaled and partial "
+"rotary encodings used by recent models. Default: ``None``."
+msgstr ""
+
+#: ../../../../../../.conda/lib/python3.12/site-packages/mlx/nn/layers/positional_encoding.py:docstring
+#: of mlx.nn.layers.positional_encoding.RoPE:28
+msgid ""
+"If set, only the first ``int(dims * partial_rotary_factor)`` features are "
+"rotated and the remaining ones are left unchanged. Must be in ``(0, 1]``. "
+"Default: ``None``."
 msgstr ""
 
 #: ../../../src/python/nn/_autosummary/mlx.nn.RoPE.rst:12
