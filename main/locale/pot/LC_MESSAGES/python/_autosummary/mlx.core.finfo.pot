@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MLX main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-22 13:31+0000\n"
+"POT-Creation-Date: 2026-12-08 09:40+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -30,7 +30,7 @@ msgid "Methods"
 msgstr ""
 
 #: ../../../src/python/_autosummary/mlx.core.finfo.rst:21:<autosummary>:1
-msgid ":py:obj:`__init__ <mlx.core.finfo.__init__>`\\ \\(self\\, arg\\, \\/\\)"
+msgid ":py:obj:`__init__ <mlx.core.finfo.__init__>`\\ \\(\\-\\> None\\)"
 msgstr ""
 
 #: ../../../src/python/_autosummary/mlx.core.finfo.rst:23
@@ -38,7 +38,7 @@ msgid "Attributes"
 msgstr ""
 
 #: ../../../src/python/_autosummary/mlx.core.finfo.rst:31:<autosummary>:1
-msgid ":py:obj:`bits <mlx.core.finfo.bits>`\\"
+msgid ":py:obj:`bits <mlx.core.finfo.bits>`"
 msgstr ""
 
 #: ../../../src/python/_autosummary/mlx.core.finfo.rst:31:<autosummary>:1
@@ -46,7 +46,7 @@ msgid "The number of bits occupied by the type."
 msgstr ""
 
 #: ../../../src/python/_autosummary/mlx.core.finfo.rst:31:<autosummary>:1
-msgid ":py:obj:`dtype <mlx.core.finfo.dtype>`\\"
+msgid ":py:obj:`dtype <mlx.core.finfo.dtype>`"
 msgstr ""
 
 #: ../../../src/python/_autosummary/mlx.core.finfo.rst:31:<autosummary>:1
@@ -54,7 +54,7 @@ msgid "The :obj:`Dtype`."
 msgstr ""
 
 #: ../../../src/python/_autosummary/mlx.core.finfo.rst:31:<autosummary>:1
-msgid ":py:obj:`eps <mlx.core.finfo.eps>`\\"
+msgid ":py:obj:`eps <mlx.core.finfo.eps>`"
 msgstr ""
 
 #: ../../../src/python/_autosummary/mlx.core.finfo.rst:31:<autosummary>:1
@@ -64,7 +64,7 @@ msgid ""
 msgstr ""
 
 #: ../../../src/python/_autosummary/mlx.core.finfo.rst:31:<autosummary>:1
-msgid ":py:obj:`max <mlx.core.finfo.max>`\\"
+msgid ":py:obj:`max <mlx.core.finfo.max>`"
 msgstr ""
 
 #: ../../../src/python/_autosummary/mlx.core.finfo.rst:31:<autosummary>:1
@@ -72,7 +72,7 @@ msgid "The largest representable number."
 msgstr ""
 
 #: ../../../src/python/_autosummary/mlx.core.finfo.rst:31:<autosummary>:1
-msgid ":py:obj:`min <mlx.core.finfo.min>`\\"
+msgid ":py:obj:`min <mlx.core.finfo.min>`"
 msgstr ""
 
 #: ../../../src/python/_autosummary/mlx.core.finfo.rst:31:<autosummary>:1
@@ -80,7 +80,7 @@ msgid "The smallest representable number."
 msgstr ""
 
 #: ../../../src/python/_autosummary/mlx.core.finfo.rst:31:<autosummary>:1
-msgid ":py:obj:`smallest_normal <mlx.core.finfo.smallest_normal>`\\"
+msgid ":py:obj:`smallest_normal <mlx.core.finfo.smallest_normal>`"
 msgstr ""
 
 #: ../../../src/python/_autosummary/mlx.core.finfo.rst:31:<autosummary>:1

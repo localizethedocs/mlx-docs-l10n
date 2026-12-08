@@ -1,0 +1,46 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Apple
+# This file is distributed under the same license as the MLX package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: MLX main\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-08 09:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../src/python/config.rst:2
+msgid "Config"
+msgstr ""
+
+#: ../../../src/python/config.rst:11:<autosummary>:1
+msgid ":py:obj:`update <mlx.core.config.update>`\\ \\(name\\, value\\)"
+msgstr ""
+
+#: ../../../src/python/config.rst:11:<autosummary>:1
+msgid "Set the value of a process-wide configuration."
+msgstr ""
+
+#: ../../../src/python/config.rst:11:<autosummary>:1
+msgid ":py:obj:`get <mlx.core.config.get>`\\ \\(name\\, default\\_value\\)"
+msgstr ""
+
+#: ../../../src/python/config.rst:11:<autosummary>:1
+msgid "Read the value of a configuration."
+msgstr ""
+
+#: ../../../src/python/config.rst:11:<autosummary>:1
+msgid ""
+":py:obj:`scoped_update <mlx.core.config.scoped_update>`\\ \\(\\*\\*configs\\)"
+msgstr ""
+
+#: ../../../src/python/config.rst:11:<autosummary>:1
+msgid "Create a context manager to set configurations for current thread."
+msgstr ""
