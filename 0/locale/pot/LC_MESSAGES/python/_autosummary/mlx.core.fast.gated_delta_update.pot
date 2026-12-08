@@ -1,0 +1,80 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Apple
+# This file is distributed under the same license as the MLX package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: MLX 0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-08 09:41+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../src/python/_autosummary/mlx.core.fast.gated_delta_update.rst:2
+msgid "mlx.core.fast.gated\\_delta\\_update"
+msgstr ""
+
+#: ../../../docstring of mlx.core.fast.gated_delta_update:1
+msgid "Gated delta network forward pass."
+msgstr ""
+
+#: ../../../docstring of mlx.core.fast.gated_delta_update:3
+msgid ""
+"The number of value heads ``Hv`` must be a multiple of the number of query "
+"and key heads ``Hk``."
+msgstr ""
+
+#: ../../../src/python/_autosummary/mlx.core.fast.gated_delta_update.rst:0
+msgid "Parameters"
+msgstr ""
+
+#: ../../../docstring of mlx.core.fast.gated_delta_update:6
+msgid "Queries with shape ``[B, T, Hk, Dk]``."
+msgstr ""
+
+#: ../../../docstring of mlx.core.fast.gated_delta_update:8
+msgid "Keys with shape ``[B, T, Hk, Dk]``."
+msgstr ""
+
+#: ../../../docstring of mlx.core.fast.gated_delta_update:10
+msgid "Values with shape ``[B, T, Hv, Dv]``."
+msgstr ""
+
+#: ../../../docstring of mlx.core.fast.gated_delta_update:12
+msgid ""
+"Decay rates in linear space with shape ``[B, T, Hv]`` or ``[B, T, Hv, Dk]``."
+msgstr ""
+
+#: ../../../docstring of mlx.core.fast.gated_delta_update:15
+msgid "Delta update rates with shape ``[B, T, Hv]``."
+msgstr ""
+
+#: ../../../docstring of mlx.core.fast.gated_delta_update:17
+msgid "Initial state with shape ``[B, Hv, Dv, Dk]``. Default: zeros."
+msgstr ""
+
+#: ../../../docstring of mlx.core.fast.gated_delta_update:20
+msgid ""
+"Boolean mask with shape ``[B, T]``. False entries leave the state unchanged "
+"and produce zero output. Default: ``None``."
+msgstr ""
+
+#: ../../../src/python/_autosummary/mlx.core.fast.gated_delta_update.rst:0
+msgid "Returns"
+msgstr ""
+
+#: ../../../docstring of mlx.core.fast.gated_delta_update:25
+msgid ""
+"The output with shape ``[B, T, Hv, Dv]`` and the final state with shape "
+"``[B, Hv, Dv, Dk]`` and dtype ``float32``."
+msgstr ""
+
+#: ../../../src/python/_autosummary/mlx.core.fast.gated_delta_update.rst:0
+msgid "Return type"
+msgstr ""
