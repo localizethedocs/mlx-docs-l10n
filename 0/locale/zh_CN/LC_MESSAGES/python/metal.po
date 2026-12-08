@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MLX 0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-23 11:30+0000\n"
+"POT-Creation-Date: 2026-12-08 09:41+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -21,30 +21,38 @@ msgstr ""
 msgid "Metal"
 msgstr ""
 
-#: ../../../src/python/metal.rst:12:<autosummary>:1
+#: ../../../src/python/metal.rst:13:<autosummary>:1
 msgid ":py:obj:`is_available <mlx.core.metal.is_available>`\\ \\(\\)"
 msgstr ""
 
-#: ../../../src/python/metal.rst:12:<autosummary>:1
+#: ../../../src/python/metal.rst:13:<autosummary>:1
 msgid "Check if the Metal back-end is available."
 msgstr ""
 
-#: ../../../src/python/metal.rst:12:<autosummary>:1
+#: ../../../src/python/metal.rst:13:<autosummary>:1
+msgid ":py:obj:`is_nax_available <mlx.core.metal.is_nax_available>`\\ \\(\\)"
+msgstr ""
+
+#: ../../../src/python/metal.rst:13:<autosummary>:1
+msgid "Check if MLX kernels can use the GPU neural accelerators (NAX)."
+msgstr ""
+
+#: ../../../src/python/metal.rst:13:<autosummary>:1
 msgid ":py:obj:`device_info <mlx.core.metal.device_info>`\\ \\(\\)"
 msgstr ""
 
-#: ../../../src/python/metal.rst:12:<autosummary>:1
+#: ../../../src/python/metal.rst:13:<autosummary>:1
 msgid ":py:obj:`start_capture <mlx.core.metal.start_capture>`\\ \\(path\\)"
 msgstr ""
 
-#: ../../../src/python/metal.rst:12:<autosummary>:1
+#: ../../../src/python/metal.rst:13:<autosummary>:1
 msgid "Start a Metal capture."
 msgstr ""
 
-#: ../../../src/python/metal.rst:12:<autosummary>:1
+#: ../../../src/python/metal.rst:13:<autosummary>:1
 msgid ":py:obj:`stop_capture <mlx.core.metal.stop_capture>`\\ \\(\\)"
 msgstr ""
 
-#: ../../../src/python/metal.rst:12:<autosummary>:1
+#: ../../../src/python/metal.rst:13:<autosummary>:1
 msgid "Stop a Metal capture."
 msgstr ""

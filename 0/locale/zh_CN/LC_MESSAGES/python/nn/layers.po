@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MLX 0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-06 15:14+0000\n"
+"POT-Creation-Date: 2026-12-08 09:41+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -498,8 +498,8 @@ msgstr ""
 
 #: ../../../src/python/nn/layers.rst:81:<autosummary>:1
 msgid ""
-":py:obj:`RoPE <mlx.nn.RoPE>`\\ \\(dims\\[\\, traditional\\, base\\, scale\\]"
-"\\)"
+":py:obj:`RoPE <mlx.nn.RoPE>`\\ \\(dims\\[\\, traditional\\, base\\, "
+"scale\\, ...\\]\\)"
 msgstr ""
 
 #: ../../../src/python/nn/layers.rst:81:<autosummary>:1

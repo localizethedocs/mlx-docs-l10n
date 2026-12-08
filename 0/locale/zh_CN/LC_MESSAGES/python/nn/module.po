@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MLX 0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-23 11:30+0000\n"
+"POT-Creation-Date: 2026-12-08 09:41+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -88,7 +88,7 @@ msgid "Attributes"
 msgstr ""
 
 #: ../../../src/python/nn/module.rst:15:<autosummary>:1
-msgid ":py:obj:`Module.training <mlx.nn.Module.training>`\\"
+msgid ":py:obj:`Module.training <mlx.nn.Module.training>`"
 msgstr ""
 
 #: ../../../src/python/nn/module.rst:15:<autosummary>:1
@@ -96,7 +96,7 @@ msgid "Boolean indicating if the model is in training mode."
 msgstr ""
 
 #: ../../../src/python/nn/module.rst:15:<autosummary>:1
-msgid ":py:obj:`Module.state <mlx.nn.Module.state>`\\"
+msgid ":py:obj:`Module.state <mlx.nn.Module.state>`"
 msgstr ""
 
 #: ../../../src/python/nn/module.rst:15:<autosummary>:1
@@ -227,8 +227,8 @@ msgstr ""
 
 #: ../../../src/python/nn/module.rst:38:<autosummary>:1
 msgid ""
-":py:obj:`Module.set_dtype <mlx.nn.Module.set_dtype>`\\ \\(dtype\\[\\, "
-"predicate\\]\\)"
+":py:obj:`Module.set_dtype <mlx.nn.Module.set_dtype>`\\ \\(dtype\\, "
+"predicate\\, ...\\)"
 msgstr ""
 
 #: ../../../src/python/nn/module.rst:38:<autosummary>:1

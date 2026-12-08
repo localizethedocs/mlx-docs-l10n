@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MLX 0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-06 15:14+0000\n"
+"POT-Creation-Date: 2026-12-08 09:41+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -48,7 +48,7 @@ msgstr ""
 
 #: ../../../docstring of mlx.core.qqmm:15
 msgid ""
-"If ``x`` and `w`` are not quantized, their data types must be ``float32``, "
+"If ``x`` and ``w`` are not quantized, their data types must be ``float32``, "
 "``float16``, or ``bfloat16``. If ``w`` is quantized, it must be packed in "
 "unsigned integers. ``global_scale_x`` and ``global_scale_w`` are only used "
 "for ``nvfp4`` quantization."
@@ -88,9 +88,9 @@ msgstr ""
 
 #: ../../../docstring of mlx.core.qqmm:35
 msgid ""
-"The quantization mode. Default: ``\"nvfp4\"``. Supported modes are ``nvfp4`` "
-"and ``mxfp8``. See the :ref:`table of quantization modes <quantize-modes>` "
-"for details."
+"The quantization mode. Default: ``\"nvfp4\"``. Supported modes are "
+"``nvfp4``, ``mxfp4`` and ``mxfp8``. See the :ref:`table of quantization "
+"modes <quantize-modes>` for details."
 msgstr ""
 
 #: ../../../docstring of mlx.core.qqmm:39
@@ -111,8 +111,7 @@ msgstr ""
 
 #: ../../../docstring of mlx.core.qqmm:46
 msgid ""
-"The result of the multiplication of quantized ``x`` with quantized ``w``. "
-"needed)."
+"The result of the multiplication of quantized ``x`` with quantized ``w``."
 msgstr ""
 
 #: ../../../src/python/_autosummary/mlx.core.qqmm.rst:0

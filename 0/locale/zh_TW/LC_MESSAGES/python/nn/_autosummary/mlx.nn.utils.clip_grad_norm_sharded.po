@@ -1,0 +1,73 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Apple
+# This file is distributed under the same license as the MLX package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: MLX 0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-08 09:41+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../src/python/nn/_autosummary/mlx.nn.utils.clip_grad_norm_sharded.rst:2
+msgid "mlx.nn.utils.clip\\_grad\\_norm\\_sharded"
+msgstr ""
+
+#: ../../../../../../.conda/lib/python3.12/site-packages/mlx/nn/utils.py:docstring
+#: of mlx.nn.utils.clip_grad_norm_sharded:1
+msgid "Clip the global norm of gradients that are sharded across a group."
+msgstr ""
+
+#: ../../../../../../.conda/lib/python3.12/site-packages/mlx/nn/utils.py:docstring
+#: of mlx.nn.utils.clip_grad_norm_sharded:3
+msgid ""
+"This is the sharded equivalent of :func:`mlx.optimizers.clip_grad_norm`. "
+"Each member of the group holds only a shard of the gradients, so the global "
+"norm is computed by summing the local squared norms across the group before "
+"rescaling. It is useful for clipping the gradients of a module wrapped "
+"with :func:`mlx.nn.layers.distributed.fully_shard`."
+msgstr ""
+
+#: ../../../src/python/nn/_autosummary/mlx.nn.utils.clip_grad_norm_sharded.rst:0
+msgid "Parameters"
+msgstr ""
+
+#: ../../../../../../.conda/lib/python3.12/site-packages/mlx/nn/utils.py:docstring
+#: of mlx.nn.utils.clip_grad_norm_sharded:10
+msgid "A Python tree containing the local shard of the gradient arrays."
+msgstr ""
+
+#: ../../../../../../.conda/lib/python3.12/site-packages/mlx/nn/utils.py:docstring
+#: of mlx.nn.utils.clip_grad_norm_sharded:13
+msgid "The maximum allowed global norm of the gradients."
+msgstr ""
+
+#: ../../../../../../.conda/lib/python3.12/site-packages/mlx/nn/utils.py:docstring
+#: of mlx.nn.utils.clip_grad_norm_sharded:15
+msgid ""
+"The group across which the gradients are sharded. If set to ``None`` the "
+"global group is used. Default: ``None``."
+msgstr ""
+
+#: ../../../src/python/nn/_autosummary/mlx.nn.utils.clip_grad_norm_sharded.rst:0
+msgid "Returns"
+msgstr ""
+
+#: ../../../../../../.conda/lib/python3.12/site-packages/mlx/nn/utils.py:docstring
+#: of mlx.nn.utils.clip_grad_norm_sharded:20
+msgid ""
+"The possibly rescaled local shard of the gradients and the global gradient "
+"norm."
+msgstr ""
+
+#: ../../../src/python/nn/_autosummary/mlx.nn.utils.clip_grad_norm_sharded.rst:0
+msgid "Return type"
+msgstr ""
