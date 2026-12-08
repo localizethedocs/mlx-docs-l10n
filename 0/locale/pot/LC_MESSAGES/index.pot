@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MLX 0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-06 15:14+0000\n"
+"POT-Creation-Date: 2026-12-08 09:41+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -33,11 +33,11 @@ msgstr ""
 msgid "Python API Reference"
 msgstr ""
 
-#: ../../../src/index.rst:86
+#: ../../../src/index.rst:87
 msgid "C++ API Reference"
 msgstr ""
 
-#: ../../../src/index.rst:92
+#: ../../../src/index.rst:94
 msgid "Further Reading"
 msgstr ""
 
@@ -83,10 +83,11 @@ msgstr ""
 
 #: ../../../src/index.rst:20
 msgid ""
-"The design of MLX is inspired by frameworks like `PyTorch <https://pytorch."
-"org/>`_, `Jax <https://github.com/google/jax>`_, and `ArrayFire <https://"
-"arrayfire.org/>`_. A notable difference from these frameworks and MLX is the "
-"*unified memory model*. Arrays in MLX live in shared memory. Operations on "
-"MLX arrays can be performed on any of the supported device types without "
-"performing data copies. Currently supported device types are the CPU and GPU."
+"The design of MLX is inspired by frameworks like `PyTorch <https://"
+"pytorch.org/>`_, `Jax <https://github.com/google/jax>`_, and `ArrayFire "
+"<https://arrayfire.org/>`_. A notable difference from these frameworks and "
+"MLX is the *unified memory model*. Arrays in MLX live in shared memory. "
+"Operations on MLX arrays can be performed on any of the supported device "
+"types without performing data copies. Currently supported device types are "
+"the CPU and GPU."
 msgstr ""
