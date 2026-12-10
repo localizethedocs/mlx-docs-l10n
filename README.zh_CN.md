@@ -69,7 +69,7 @@
 
 <p></p>
 
-The goal of this project is to translate The MLX Documentation into multiple languages. 翻译是通过 Crowdin 平台进行贡献，并自动与 GitHub 仓库进行同步，且可以在 GitHub Pages 进行预览。
+The goal of this project is to translate _The MLX Documentation_ into multiple languages. 翻译是通过 Crowdin 平台进行贡献，并自动与 GitHub 仓库进行同步，且可以在 GitHub Pages 进行预览。
 
 > [!NOTE]
 > 翻译为<strong>非官方</strong>且<strong>由社区驱动的</strong>。 If you find any inaccuracies, always refer to the <a href="https://ml-explore.github.io/mlx">official documentation</a> or the <a href="https://github.com/ml-explore/mlx">source repository</a> of the upstream project for the most reliable information.
