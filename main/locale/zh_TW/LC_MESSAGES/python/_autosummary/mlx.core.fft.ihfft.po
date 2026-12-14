@@ -27,7 +27,7 @@ msgstr ""
 
 #: ../../../src/python/_autosummary/mlx.core.fft.ihfft.rst:0
 msgid "Parameters"
-msgstr ""
+msgstr "參數"
 
 #: ../../../docstring of mlx.core.fft.ihfft:3
 msgid "The real input array."
@@ -52,7 +52,7 @@ msgstr ""
 
 #: ../../../src/python/_autosummary/mlx.core.fft.ihfft.rst:0
 msgid "Returns"
-msgstr ""
+msgstr "回傳值"
 
 #: ../../../docstring of mlx.core.fft.ihfft:16
 msgid "The complex array containing the inverse of :func:`hfft`."
@@ -60,4 +60,4 @@ msgstr ""
 
 #: ../../../src/python/_autosummary/mlx.core.fft.ihfft.rst:0
 msgid "Return type"
-msgstr ""
+msgstr "回傳值型別"

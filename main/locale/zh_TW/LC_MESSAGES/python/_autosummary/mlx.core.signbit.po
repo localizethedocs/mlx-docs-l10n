@@ -33,7 +33,7 @@ msgstr ""
 
 #: ../../../src/python/_autosummary/mlx.core.signbit.rst:0
 msgid "Parameters"
-msgstr ""
+msgstr "參數"
 
 #: ../../../docstring of mlx.core.signbit:6
 msgid "Input array or scalar with a non-complex dtype."
@@ -41,7 +41,7 @@ msgstr ""
 
 #: ../../../src/python/_autosummary/mlx.core.signbit.rst:0
 msgid "Returns"
-msgstr ""
+msgstr "回傳值"
 
 #: ../../../docstring of mlx.core.signbit:9
 msgid ""
@@ -51,4 +51,4 @@ msgstr ""
 
 #: ../../../src/python/_autosummary/mlx.core.signbit.rst:0
 msgid "Return type"
-msgstr ""
+msgstr "回傳值型別"

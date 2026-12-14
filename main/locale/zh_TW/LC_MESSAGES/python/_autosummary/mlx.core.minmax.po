@@ -31,11 +31,11 @@ msgstr ""
 
 #: ../../../src/python/_autosummary/mlx.core.minmax.rst:0
 msgid "Parameters"
-msgstr ""
+msgstr "參數"
 
 #: ../../../docstring of mlx.core.minmax:5
 msgid "Input array."
-msgstr ""
+msgstr "輸入陣列。"
 
 #: ../../../docstring of mlx.core.minmax:7
 msgid ""
@@ -48,7 +48,7 @@ msgstr ""
 
 #: ../../../src/python/_autosummary/mlx.core.minmax.rst:0
 msgid "Returns"
-msgstr ""
+msgstr "回傳值"
 
 #: ../../../docstring of mlx.core.minmax:14
 msgid "The minimum and maximum arrays, in that order."
@@ -56,4 +56,4 @@ msgstr ""
 
 #: ../../../src/python/_autosummary/mlx.core.minmax.rst:0
 msgid "Return type"
-msgstr ""
+msgstr "回傳值型別"

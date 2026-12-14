@@ -31,7 +31,7 @@ msgstr ""
 
 #: ../../../src/python/_autosummary/mlx.core.config.scoped_update.rst:0
 msgid "Parameters"
-msgstr ""
+msgstr "參數"
 
 #: ../../../docstring of mlx.core.config.scoped_update:5
 msgid "Configuration names and values as keyword arguments."

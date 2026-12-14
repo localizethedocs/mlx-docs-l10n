@@ -1,20 +1,20 @@
 [zh_CN]
 Number     of completed   po    files   : 0
 Number     of progressing po    files   : 0
-Number     of unstarted   po    files   : 613
-Number     of total       po    files   : 613
+Number     of unstarted   po    files   : 630
+Number     of total       po    files   : 630
 Percentage of completed   po    files   : 0%
 Number     of translated  msgid entries : 0
 Number     of fuzzy       msgid entries : 0
-Number     of total       msgid entries : 8060
+Number     of total       msgid entries : 8250
 Percentage of translated  msgid entries : 0%
 [zh_TW]
-Number     of completed   po    files   : 10
-Number     of progressing po    files   : 559
-Number     of unstarted   po    files   : 44
-Number     of total       po    files   : 613
+Number     of completed   po    files   : 12
+Number     of progressing po    files   : 568
+Number     of unstarted   po    files   : 50
+Number     of total       po    files   : 630
 Percentage of completed   po    files   : 1%
-Number     of translated  msgid entries : 2861
+Number     of translated  msgid entries : 2859
 Number     of fuzzy       msgid entries : 0
-Number     of total       msgid entries : 8060
-Percentage of translated  msgid entries : 35%
+Number     of total       msgid entries : 8250
+Percentage of translated  msgid entries : 34%
