@@ -37,9 +37,9 @@
     "branch" : "main",
     "commit" : 
     {
-      "date" : "2026-12-08 16:04:48 +0900",
-      "hash" : "d64465ba0ad984079e9dbbc452a1e12b908d7b87",
-      "title" : "Align arrays in save_safetensors like the reference writer (#5078)"
+      "date" : "2026-12-15 12:42:08 +0900",
+      "hash" : "d9744caee040cf4082f9ece45c28d16b8a43b0e2",
+      "title" : "python: Add mx.linalg.outer alias for Array API compatibility (#5137)"
     }
   },
   "type" : "branch",

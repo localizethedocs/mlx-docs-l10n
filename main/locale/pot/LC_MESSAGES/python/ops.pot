@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MLX main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-08 09:40+0000\n"
+"POT-Creation-Date: 2026-12-15 04:15+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -1222,7 +1222,7 @@ msgid ""
 msgstr ""
 
 #: ../../../src/python/ops.rst:216:<autosummary>:1
-msgid "Move an axis to a new position."
+msgid "Move axes of an array to new positions."
 msgstr ""
 
 #: ../../../src/python/ops.rst:216:<autosummary>:1

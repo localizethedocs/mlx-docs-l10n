@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MLX main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-31 15:41+0000\n"
+"POT-Creation-Date: 2026-12-15 04:15+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -44,11 +44,11 @@ msgid "Using `Apple silicon <https://support.apple.com/en-us/116943>`_"
 msgstr ""
 
 #: ../../../src/install.rst:19
-msgid "Using a native Python >= 3.10"
+msgid "Using a native Python >= 3.11"
 msgstr ""
 
 #: ../../../src/install.rst:20
-msgid "macOS >= 14.0"
+msgid "macOS >= 15.0"
 msgstr ""
 
 #: ../../../src/install.rst:23
@@ -86,11 +86,11 @@ msgid "CUDA toolkit >= 12.0"
 msgstr ""
 
 #: ../../../src/install.rst:41 ../../../src/install.rst:59
-msgid "Linux distribution with glibc >= 2.35"
+msgid "Linux distribution with glibc >= 2.39"
 msgstr ""
 
 #: ../../../src/install.rst:42 ../../../src/install.rst:60
-msgid "Python >= 3.10"
+msgid "Python >= 3.11"
 msgstr ""
 
 #: ../../../src/install.rst:44
