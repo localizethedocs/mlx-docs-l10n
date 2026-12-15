@@ -19,4 +19,4 @@ msgstr ""
 
 #: ../../../src/cpp/fast.rst:4
 msgid "Fast"
-msgstr ""
+msgstr "快速"

@@ -31,7 +31,7 @@ msgstr ""
 
 #: ../../../src/python/_autosummary/mlx.nn.utils.checkpoint.rst:0
 msgid "Parameters"
-msgstr ""
+msgstr "參數"
 
 #: ../../../../../../.conda/lib/python3.12/site-packages/mlx/nn/utils.py:docstring
 #: of mlx.nn.utils.checkpoint:5
@@ -48,7 +48,7 @@ msgstr ""
 
 #: ../../../src/python/_autosummary/mlx.nn.utils.checkpoint.rst:0
 msgid "Returns"
-msgstr ""
+msgstr "回傳值"
 
 #: ../../../../../../.conda/lib/python3.12/site-packages/mlx/nn/utils.py:docstring
 #: of mlx.nn.utils.checkpoint:12

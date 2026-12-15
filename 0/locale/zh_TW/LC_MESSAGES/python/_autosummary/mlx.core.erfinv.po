@@ -31,7 +31,7 @@ msgstr "參數"
 
 #: ../../../docstring of mlx.core.erfinv:3
 msgid "Input array."
-msgstr "輸入陣列。"
+msgstr ""
 
 #: ../../../src/python/_autosummary/mlx.core.erfinv.rst:0
 msgid "Returns"

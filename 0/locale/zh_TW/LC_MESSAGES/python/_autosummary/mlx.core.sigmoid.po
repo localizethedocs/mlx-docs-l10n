@@ -41,7 +41,7 @@ msgstr "參數"
 
 #: ../../../docstring of mlx.core.sigmoid:8
 msgid "Input array."
-msgstr "輸入陣列。"
+msgstr ""
 
 #: ../../../src/python/_autosummary/mlx.core.sigmoid.rst:0
 msgid "Returns"

@@ -32,7 +32,7 @@ msgstr "參數"
 
 #: ../../../docstring of mlx.core.conjugate:4
 msgid "Input array"
-msgstr "輸入陣列"
+msgstr ""
 
 #: ../../../src/python/_autosummary/mlx.core.conjugate.rst:0
 msgid "Returns"

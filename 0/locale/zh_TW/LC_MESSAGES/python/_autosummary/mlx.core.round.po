@@ -43,7 +43,7 @@ msgstr "參數"
 
 #: ../../../docstring of mlx.core.round:10
 msgid "Input array"
-msgstr "輸入陣列"
+msgstr ""
 
 #: ../../../docstring of mlx.core.round:12
 msgid "Number of decimal places to round to. (default: 0)"

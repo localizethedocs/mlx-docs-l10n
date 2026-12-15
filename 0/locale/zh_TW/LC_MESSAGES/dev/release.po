@@ -52,7 +52,7 @@ msgstr ""
 
 #: ../../../src/dev/release.rst:16
 msgid "Troubleshooting"
-msgstr ""
+msgstr "疑難排解"
 
 #: ../../../src/dev/release.rst:19
 msgid "Build or test failure"

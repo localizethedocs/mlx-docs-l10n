@@ -33,7 +33,7 @@ msgstr ""
 
 #: ../../../src/python/_autosummary/mlx.core.cuda.get_arch_list.rst:0
 msgid "Returns"
-msgstr ""
+msgstr "回傳值"
 
 #: ../../../docstring of mlx.core.cuda.get_arch_list:6
 msgid ""
@@ -42,4 +42,4 @@ msgstr ""
 
 #: ../../../src/python/_autosummary/mlx.core.cuda.get_arch_list.rst:0
 msgid "Return type"
-msgstr ""
+msgstr "回傳值型別"
