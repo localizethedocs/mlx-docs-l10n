@@ -37,9 +37,9 @@
     "branch" : "main",
     "commit" : 
     {
-      "date" : "2026-12-08 16:04:48 +0900",
-      "hash" : "d64465ba0ad984079e9dbbc452a1e12b908d7b87",
-      "title" : "Align arrays in save_safetensors like the reference writer (#5078)"
+      "date" : "2026-12-21 18:58:44 +0900",
+      "hash" : "dd1e87f23ae76f55a44bfcf5f4862bb00323307a",
+      "title" : "Add hypot (#5175)"
     }
   },
   "type" : "branch",
