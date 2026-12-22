@@ -10,11 +10,11 @@ Number     of total       msgid entries : 8203
 Percentage of translated  msgid entries : 0%
 [zh_TW]
 Number     of completed   po    files   : 11
-Number     of progressing po    files   : 556
-Number     of unstarted   po    files   : 60
+Number     of progressing po    files   : 566
+Number     of unstarted   po    files   : 50
 Number     of total       po    files   : 627
 Percentage of completed   po    files   : 1%
-Number     of translated  msgid entries : 2840
+Number     of translated  msgid entries : 2823
 Number     of fuzzy       msgid entries : 0
 Number     of total       msgid entries : 8203
 Percentage of translated  msgid entries : 34%
