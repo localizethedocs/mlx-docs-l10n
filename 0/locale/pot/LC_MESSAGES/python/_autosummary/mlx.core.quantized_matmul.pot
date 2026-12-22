@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MLX 0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-23 11:30+0000\n"
+"POT-Creation-Date: 2026-12-22 15:51+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -74,11 +74,17 @@ msgstr ""
 msgid "The quantization mode. Default: ``\"affine\"``."
 msgstr ""
 
+#: ../../../docstring of mlx.core.quantized_matmul:29
+msgid ""
+"The per-input float32 scale used for ``nvfp4`` quantization of ``w``. "
+"Default: ``None``."
+msgstr ""
+
 #: ../../../src/python/_autosummary/mlx.core.quantized_matmul.rst:0
 msgid "Returns"
 msgstr ""
 
-#: ../../../docstring of mlx.core.quantized_matmul:30
+#: ../../../docstring of mlx.core.quantized_matmul:33
 msgid "The result of the multiplication of ``x`` with ``w``."
 msgstr ""
 
