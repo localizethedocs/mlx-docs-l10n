@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MLX 0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-23 11:30+0000\n"
+"POT-Creation-Date: 2026-12-22 15:51+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -22,7 +22,7 @@ msgid "mlx.core.moveaxis"
 msgstr ""
 
 #: ../../../docstring of mlx.core.moveaxis:1
-msgid "Move an axis to a new position."
+msgid "Move axes of an array to new positions."
 msgstr ""
 
 #: ../../../src/python/_autosummary/mlx.core.moveaxis.rst:0
@@ -34,11 +34,11 @@ msgid "Input array."
 msgstr ""
 
 #: ../../../docstring of mlx.core.moveaxis:5
-msgid "Specifies the source axis."
+msgid "Original positions of the axes to move."
 msgstr ""
 
 #: ../../../docstring of mlx.core.moveaxis:7
-msgid "Specifies the destination axis."
+msgid "Destination positions for each of the original axes."
 msgstr ""
 
 #: ../../../src/python/_autosummary/mlx.core.moveaxis.rst:0
@@ -46,7 +46,7 @@ msgid "Returns"
 msgstr ""
 
 #: ../../../docstring of mlx.core.moveaxis:10
-msgid "The array with the axis moved."
+msgid "The array with moved axes."
 msgstr ""
 
 #: ../../../src/python/_autosummary/mlx.core.moveaxis.rst:0
