@@ -1,0 +1,62 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Apple
+# This file is distributed under the same license as the MLX package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: MLX main\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-28 18:21+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../src/python/_autosummary/mlx.core.isin.rst:2
+msgid "mlx.core.isin"
+msgstr ""
+
+#: ../../../docstring of mlx.core.isin:1
+msgid "Test whether each element of ``element`` is in ``test_elements``."
+msgstr ""
+
+#: ../../../docstring of mlx.core.isin:3
+msgid ""
+"Supports numpy-style broadcasting of the output over ``element``'s shape."
+msgstr ""
+
+#: ../../../src/python/_autosummary/mlx.core.isin.rst:0
+msgid "Parameters"
+msgstr ""
+
+#: ../../../docstring of mlx.core.isin:5
+msgid "Input array."
+msgstr ""
+
+#: ../../../docstring of mlx.core.isin:7
+msgid "The values to test against. It is flattened before the comparison."
+msgstr ""
+
+#: ../../../docstring of mlx.core.isin:10
+msgid ""
+"If ``True``, return the elements *not* in ``test_elements``. Default: "
+"``False``."
+msgstr ""
+
+#: ../../../src/python/_autosummary/mlx.core.isin.rst:0
+msgid "Returns"
+msgstr ""
+
+#: ../../../docstring of mlx.core.isin:14
+msgid ""
+"A boolean array with the same shape as ``element``, true where the element "
+"is in ``test_elements``."
+msgstr ""
+
+#: ../../../src/python/_autosummary/mlx.core.isin.rst:0
+msgid "Return type"
+msgstr ""

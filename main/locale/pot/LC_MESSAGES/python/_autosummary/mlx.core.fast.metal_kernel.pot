@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MLX main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-31 15:41+0000\n"
+"POT-Creation-Date: 2026-12-28 18:21+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -88,19 +88,40 @@ msgid ""
 "as ``exp(-inf) == 0``. Default: ``\"safe\"``."
 msgstr ""
 
+#: ../../../docstring of mlx.core.fast.metal_kernel:33
+msgid ""
+"Dynamic threadgroup memory size in bytes. Bound as ``threadgroup uchar* "
+"threadgroup_memory [[threadgroup(0)]]``. Default: ``0``."
+msgstr ""
+
+#: ../../../docstring of mlx.core.fast.metal_kernel:36
+msgid ""
+"Optional Metal ``[[max_total_threads_per_threadgroup(N)]]`` kernel attribute "
+"hint (improves register allocation on register-heavy kernels). Default: "
+"``0`` (omitted)."
+msgstr ""
+
+#: ../../../docstring of mlx.core.fast.metal_kernel:40
+msgid ""
+"Constant C struct parameters as ``(param_name, c_type_name)`` pairs, emitted "
+"as ``const constant <c_type_name>* <param_name> [[buffer(i)]]`` and bound "
+"via ``setBytes`` (1 buffer slot per struct, zero array allocations). "
+"Default: ``None``."
+msgstr ""
+
 #: ../../../src/python/_autosummary/mlx.core.fast.metal_kernel.rst:0
 msgid "Returns"
 msgstr ""
 
-#: ../../../docstring of mlx.core.fast.metal_kernel:34
+#: ../../../docstring of mlx.core.fast.metal_kernel:46
 msgid "Callable ``metal_kernel``."
 msgstr ""
 
-#: ../../../docstring of mlx.core.fast.metal_kernel:37
+#: ../../../docstring of mlx.core.fast.metal_kernel:49
 msgid "Example"
 msgstr ""
 
-#: ../../../docstring of mlx.core.fast.metal_kernel:38
+#: ../../../docstring of mlx.core.fast.metal_kernel:50
 msgid ""
 "def exp_elementwise(a: mx.array):\n"
 "    source = '''\n"

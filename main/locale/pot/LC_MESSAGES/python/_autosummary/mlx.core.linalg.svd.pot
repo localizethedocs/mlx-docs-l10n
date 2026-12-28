@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MLX main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-12-22 08:23+0000\n"
+"POT-Creation-Date: 2026-12-28 18:21+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -33,21 +33,28 @@ msgid ""
 "last two indices."
 msgstr ""
 
+#: ../../../docstring of mlx.core.linalg.svd:7
+msgid ""
+"Metal supports ``float32`` and ``complex64``. It returns NaNs for matrices "
+"with non-finite entries or if the iteration fails to converge. Use "
+"``stream=mx.cpu`` for ``float64``."
+msgstr ""
+
 #: ../../../src/python/_autosummary/mlx.core.linalg.svd.rst:0
 msgid "Parameters"
 msgstr ""
 
-#: ../../../docstring of mlx.core.linalg.svd:7
+#: ../../../docstring of mlx.core.linalg.svd:11
 msgid "Input array."
 msgstr ""
 
-#: ../../../docstring of mlx.core.linalg.svd:9
+#: ../../../docstring of mlx.core.linalg.svd:13
 msgid ""
 "If ``True``, return the ``U``, ``S``, and ``Vt`` components. If ``False``, "
 "return only the ``S`` array. Default: ``True``."
 msgstr ""
 
-#: ../../../docstring of mlx.core.linalg.svd:12
+#: ../../../docstring of mlx.core.linalg.svd:16
 msgid ""
 "Stream or device. Defaults to ``None`` in which case the default stream of "
 "the default device is used."
@@ -57,7 +64,7 @@ msgstr ""
 msgid "Returns"
 msgstr ""
 
-#: ../../../docstring of mlx.core.linalg.svd:16
+#: ../../../docstring of mlx.core.linalg.svd:20
 msgid ""
 "If compute_uv is ``True`` returns the ``U``, ``S``, and ``Vt`` matrices, "
 "such that ``A = U @ diag(S) @ Vt``. If compute_uv is ``False`` returns "

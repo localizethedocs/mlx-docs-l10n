@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MLX main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-12-22 08:23+0000\n"
+"POT-Creation-Date: 2026-12-28 18:21+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -22,7 +22,7 @@ msgid "mlx.core.prod"
 msgstr ""
 
 #: ../../../docstring of mlx.core.prod:1
-msgid "An product reduction over the given axes."
+msgid "A product reduction over the given axes."
 msgstr ""
 
 #: ../../../src/python/_autosummary/mlx.core.prod.rst:0
@@ -43,11 +43,17 @@ msgstr ""
 msgid "Keep reduced axes as singleton dimensions, defaults to `False`."
 msgstr ""
 
+#: ../../../docstring of mlx.core.prod:12
+msgid ""
+"Specifies the data type of the output. The input is cast to this type before "
+"reduction."
+msgstr ""
+
 #: ../../../src/python/_autosummary/mlx.core.prod.rst:0
 msgid "Returns"
 msgstr ""
 
-#: ../../../docstring of mlx.core.prod:13
+#: ../../../docstring of mlx.core.prod:16
 msgid "The output array with the corresponding axes reduced."
 msgstr ""
 
