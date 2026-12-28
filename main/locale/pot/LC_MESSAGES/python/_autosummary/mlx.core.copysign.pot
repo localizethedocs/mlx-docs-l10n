@@ -1,0 +1,49 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Apple
+# This file is distributed under the same license as the MLX package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: MLX main\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-28 18:21+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../src/python/_autosummary/mlx.core.copysign.rst:2
+msgid "mlx.core.copysign"
+msgstr ""
+
+#: ../../../docstring of mlx.core.copysign:1
+msgid "Return the magnitude of each element of ``a`` with the sign of ``b``."
+msgstr ""
+
+#: ../../../src/python/_autosummary/mlx.core.copysign.rst:0
+msgid "Parameters"
+msgstr ""
+
+#: ../../../docstring of mlx.core.copysign:3
+msgid "Input magnitudes."
+msgstr ""
+
+#: ../../../docstring of mlx.core.copysign:5
+msgid "Input signs. Must be broadcastable with ``a``."
+msgstr ""
+
+#: ../../../src/python/_autosummary/mlx.core.copysign.rst:0
+msgid "Returns"
+msgstr ""
+
+#: ../../../docstring of mlx.core.copysign:8
+msgid "The signed magnitudes."
+msgstr ""
+
+#: ../../../src/python/_autosummary/mlx.core.copysign.rst:0
+msgid "Return type"
+msgstr ""

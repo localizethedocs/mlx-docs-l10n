@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MLX main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-12 17:11+0000\n"
+"POT-Creation-Date: 2026-12-28 18:21+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -25,15 +25,22 @@ msgstr ""
 msgid "Create an array from an object that supports DLPack."
 msgstr ""
 
+#: ../../../docstring of mlx.core.from_dlpack:5
+msgid ""
+"PyTorch does not wait for queued MPS work when it exports an ``mps`` tensor. "
+"Call ``torch.mps.synchronize()`` before you import the tensor, or the array "
+"can contain old data."
+msgstr ""
+
 #: ../../../src/python/_autosummary/mlx.core.from_dlpack.rst:0
 msgid "Parameters"
 msgstr ""
 
-#: ../../../docstring of mlx.core.from_dlpack:3
+#: ../../../docstring of mlx.core.from_dlpack:9
 msgid "Input object implementing ``__dlpack__`` and ``__dlpack_device__``."
 msgstr ""
 
-#: ../../../docstring of mlx.core.from_dlpack:5
+#: ../../../docstring of mlx.core.from_dlpack:11
 msgid ""
 "Whether to copy the input. If ``True``, always copy. If ``False``, never "
 "copy. If ``None``, share memory when possible and copy otherwise. Zero-copy "
@@ -44,7 +51,7 @@ msgstr ""
 msgid "Returns"
 msgstr ""
 
-#: ../../../docstring of mlx.core.from_dlpack:11
+#: ../../../docstring of mlx.core.from_dlpack:17
 msgid "An array containing the input data."
 msgstr ""
 

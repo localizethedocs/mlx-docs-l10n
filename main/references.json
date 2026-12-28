@@ -37,9 +37,9 @@
     "branch" : "main",
     "commit" : 
     {
-      "date" : "2026-12-08 16:04:48 +0900",
-      "hash" : "d64465ba0ad984079e9dbbc452a1e12b908d7b87",
-      "title" : "Align arrays in save_safetensors like the reference writer (#5078)"
+      "date" : "2026-12-28 19:05:47 +0900",
+      "hash" : "5cb41f977edc3c907519e2769792936831c25ae0",
+      "title" : "[Metal] Add linalg.solve support (#5276)"
     }
   },
   "type" : "branch",

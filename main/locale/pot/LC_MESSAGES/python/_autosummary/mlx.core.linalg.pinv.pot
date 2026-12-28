@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MLX main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-12-22 08:23+0000\n"
+"POT-Creation-Date: 2026-12-28 18:21+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -33,15 +33,21 @@ msgid ""
 "computed for each matrix in the last two dimensions of ``a``."
 msgstr ""
 
+#: ../../../docstring of mlx.core.linalg.pinv:8
+msgid ""
+"Metal uses full ``float32`` precision even when TF32 is enabled. Use "
+"``stream=mx.cpu`` for ``float64``."
+msgstr ""
+
 #: ../../../src/python/_autosummary/mlx.core.linalg.pinv.rst:0
 msgid "Parameters"
 msgstr ""
 
-#: ../../../docstring of mlx.core.linalg.pinv:8
+#: ../../../docstring of mlx.core.linalg.pinv:11
 msgid "Input array."
 msgstr ""
 
-#: ../../../docstring of mlx.core.linalg.pinv:10
+#: ../../../docstring of mlx.core.linalg.pinv:13
 msgid ""
 "Stream or device. Defaults to ``None`` in which case the default stream of "
 "the default device is used."
@@ -51,7 +57,7 @@ msgstr ""
 msgid "Returns"
 msgstr ""
 
-#: ../../../docstring of mlx.core.linalg.pinv:14
+#: ../../../docstring of mlx.core.linalg.pinv:17
 msgid "``aplus`` such that ``a @ aplus @ a = a``"
 msgstr ""
 
